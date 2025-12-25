@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\1dev\CPP\neurosearch\build\CMakeFiles\a593e14b03b196f7b2e8a3f49e7aac8e\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{CAB35827-8346-3BE0-96F5-34EF5F79AE3D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
