@@ -1,0 +1,3 @@
+D:/1dev/CPP/neurosearch/out/build/firstPreset/CMakeFiles/neural_search_ltr.dir
+D:/1dev/CPP/neurosearch/out/build/firstPreset/CMakeFiles/ALL_BUILD.dir
+D:/1dev/CPP/neurosearch/out/build/firstPreset/CMakeFiles/ZERO_CHECK.dir
